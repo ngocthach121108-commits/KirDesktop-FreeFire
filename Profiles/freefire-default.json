@@ -1,0 +1,55 @@
+{
+  "profile": "Free Fire – visual reference only",
+  "screenCoordinateSpace": "normalized-0-to-1",
+  "controls": [
+    {
+      "label": "W",
+      "x": 0.18,
+      "y": 0.78,
+      "kind": "movement"
+    },
+    {
+      "label": "A",
+      "x": 0.12,
+      "y": 0.84,
+      "kind": "movement"
+    },
+    {
+      "label": "S",
+      "x": 0.18,
+      "y": 0.9,
+      "kind": "movement"
+    },
+    {
+      "label": "D",
+      "x": 0.24,
+      "y": 0.84,
+      "kind": "movement"
+    },
+    {
+      "label": "FIRE",
+      "x": 0.88,
+      "y": 0.72,
+      "kind": "action"
+    },
+    {
+      "label": "JUMP",
+      "x": 0.83,
+      "y": 0.88,
+      "kind": "action"
+    },
+    {
+      "label": "CROUCH",
+      "x": 0.72,
+      "y": 0.9,
+      "kind": "action"
+    },
+    {
+      "label": "GLOO",
+      "x": 0.91,
+      "y": 0.53,
+      "kind": "action"
+    }
+  ],
+  "warning": "Overlay only. No touch injection or game input is performed."
+}

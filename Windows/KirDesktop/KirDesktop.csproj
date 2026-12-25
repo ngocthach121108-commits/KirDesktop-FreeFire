@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>KirDesktop</AssemblyName>
+    <RootNamespace>KirDesktop</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="..\..\Profiles\freefire-default.json" Link="Profiles\freefire-default.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

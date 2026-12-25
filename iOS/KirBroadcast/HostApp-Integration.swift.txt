@@ -1,0 +1,13 @@
+// Add equivalent logic to the iOS host app before the user starts ReplayKit broadcast.
+// Replace the App Group identifier with the same value used by the extension.
+
+import ReplayKit
+
+func saveReceiverSettings(pcIPv4: String) {
+    let defaults = UserDefaults(suiteName: "group.com.example.kirdesktop")
+    defaults?.set(pcIPv4, forKey: "hostIPv4")
+    defaults?.set(47821, forKey: "hostPort")
+}
+
+// Present RPSystemBroadcastPickerView from the host app UI.
+// The Broadcast Upload Extension must be embedded and correctly signed.

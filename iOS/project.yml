@@ -1,0 +1,44 @@
+name: KirBroadcast
+options:
+  bundleIdPrefix: com.kirdesktop
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  KirBroadcast:
+    type: application
+    platform: iOS
+    sources:
+      - path: KirHost
+        excludes:
+          - "*.example"
+          - "*.entitlements"
+          - "*.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kirdesktop.app
+        KIR_EXTENSION_BUNDLE_ID: com.kirdesktop.app.broadcast
+        INFOPLIST_FILE: KirHost/Info.plist
+        CODE_SIGN_ENTITLEMENTS: KirHost/KirHost.entitlements
+    dependencies:
+      - target: KirBroadcastExtension
+
+  KirBroadcastExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: KirBroadcast
+        excludes:
+          - "*.example"
+          - "*.txt"
+          - "*.entitlements"
+          - "*.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kirdesktop.app.broadcast
+        INFOPLIST_FILE: KirBroadcast/Info.plist
+        CODE_SIGN_ENTITLEMENTS: KirBroadcast/KirBroadcast.entitlements
+        SKIP_INSTALL: YES
